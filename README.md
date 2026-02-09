@@ -3,7 +3,7 @@
 > A 2D survival game inspired by *Vampire Survivors*, built with **Unity** and **C#**.
 > Featuring a data-driven upgrade system.
 
-[![Gameplay Demo] https://youtu.be/AEYwRAMZMMk]
+!Gameplay Demo: https://youtu.be/AEYwRAMZMMk
 
 ## 🎮 Game Overview
 Survivors-like game where the player fights against constantly spawning 5 distinct enemy types. The goal is to survive as long as possible, collect gems, and upgrade character stats.
